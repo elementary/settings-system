@@ -8,28 +8,28 @@ msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-17 17:12+0000\n"
-"PO-Revision-Date: 2019-05-13 23:02+0000\n"
-"Last-Translator: Daniel Foré <daniel@elementary.io>\n"
-"Language-Team: Armenian <https://l10n.elementary.io/projects/switchboard/"
+"PO-Revision-Date: 2026-12-01 19:05+0000\n"
+"Last-Translator: Davit Yedigaryan <davit.yedigaryan.1993@gmail.com>\n"
+"Language-Team: Armenian <https://l10n.elementaryos.org/projects/settings/"
 "about-plug-extra/hy/>\n"
 "Language: hy\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 3.6.1\n"
+"X-Generator: Weblate 2026.5\n"
 
 #: data/system.metainfo.xml.in:10
 msgid "System"
-msgstr ""
+msgstr "Համակարգ"
 
 #: data/system.metainfo.xml.in:11
 msgid "View operating system and hardware information"
-msgstr ""
+msgstr "Դիտել օպերացիոն համակարգի և սարքավորումների մասին տեղեկությունները"
 
 #: data/system.metainfo.xml.in:37
 msgid "elementary, Inc."
-msgstr ""
+msgstr "elementary, Inc."
 
 #: data/system.metainfo.xml.in:45 data/system.metainfo.xml.in:57
 #: data/system.metainfo.xml.in:71 data/system.metainfo.xml.in:84
@@ -37,7 +37,7 @@ msgstr ""
 #: data/system.metainfo.xml.in:139 data/system.metainfo.xml.in:155
 #: data/system.metainfo.xml.in:164 data/system.metainfo.xml.in:192
 msgid "Minor updates:"
-msgstr ""
+msgstr "Փոքր թարմացումներ՝"
 
 #: data/system.metainfo.xml.in:47 data/system.metainfo.xml.in:60
 #: data/system.metainfo.xml.in:73 data/system.metainfo.xml.in:86
@@ -45,108 +45,123 @@ msgstr ""
 #: data/system.metainfo.xml.in:143 data/system.metainfo.xml.in:157
 #: data/system.metainfo.xml.in:168 data/system.metainfo.xml.in:196
 msgid "Updated translations"
-msgstr ""
+msgstr "Թարմացված թարգմանություններ"
 
 #: data/system.metainfo.xml.in:59
 msgid "Screen reader improvements"
-msgstr ""
+msgstr "Բարելավվել է էկրանի ընթերցիչի աջակցությունը"
 
 #: data/system.metainfo.xml.in:111 data/system.metainfo.xml.in:135
 #: data/system.metainfo.xml.in:150
 msgid "New features:"
-msgstr ""
+msgstr "Նոր հնարավորություններ՝"
 
 #: data/system.metainfo.xml.in:113
 msgid "Manage Operating System updates, including automatic updates"
 msgstr ""
+"Ավելացվել է օպերացիոն համակարգի թարմացումների, այդ թվում՝ ավտոմատ "
+"թարմացումների կառավարում"
 
 #: data/system.metainfo.xml.in:114
 msgid "Manage additional drivers"
-msgstr ""
+msgstr "Ավելացվել է լրացուցիչ սարքավարման ծրագրերի կառավարում"
 
 #: data/system.metainfo.xml.in:118
 msgid "Improve operating system image for other Linux distributions"
 msgstr ""
+"Բարելավվել է օպերացիոն համակարգի պատկերը Linux-ի այլ դիստրիբուտիվների համար"
 
 #: data/system.metainfo.xml.in:137
 msgid "Add a button to restart to firmware setup"
-msgstr ""
+msgstr "Ավելացվել է միկրոծրագրի կարգավորման համար վերագործարկելու կոճակ"
 
 #: data/system.metainfo.xml.in:141
 msgid "Get more accurate memory and storage information"
 msgstr ""
+"Հիշողության և կուտակիչի մասին սկսել են ստացվել ավելի ճշգրիտ տեղեկություններ"
 
 #: data/system.metainfo.xml.in:142
 msgid "Handle Ryzen CPU and AMD GPU vendor string"
 msgstr ""
+"Ավելացվել է Ryzen պրոցեսորի և AMD գրաֆիկական պրոցեսորի մատակարարի տողի "
+"մշակում"
 
 #: data/system.metainfo.xml.in:152
 msgid "Added support for dark style manufacturer logos"
-msgstr ""
+msgstr "Ավելացվել է մուգ ոճի համար նախատեսված արտադրողի լոգոների աջակցություն"
 
 #: data/system.metainfo.xml.in:153
 msgid "Added support for offline firmware updates"
-msgstr ""
+msgstr "Ավելացվել է միկրոծրագրի անցանց թարմացումների աջակցություն"
 
 #: data/system.metainfo.xml.in:166
 msgid "Use formatted device name when available"
-msgstr ""
+msgstr "Սկսել է օգտագործվել սարքի ձևաչափված անունը, երբ այն հասանելի է"
 
 #: data/system.metainfo.xml.in:167
 msgid "Display more information for certain GPUs, including Intel® Xe Graphics"
 msgstr ""
+"Սկսել են ցուցադրվել ավելի շատ տեղեկություններ որոշ գրաֆիկական պրոցեսորների, "
+"այդ թվում՝ Intel® Xe Graphics-ի համար"
 
 #: data/system.metainfo.xml.in:175
 msgid "Redesign and new features:"
-msgstr ""
+msgstr "Վերաձևավորում և նոր հնարավորություններ՝"
 
 #: data/system.metainfo.xml.in:177
 msgid "Rename from About to System"
-msgstr ""
+msgstr "«Մասին» բաժինը վերանվանվել է «Համակարգ»"
 
 #: data/system.metainfo.xml.in:178
 msgid "Split Hardware and Operating System info into their own tabs"
 msgstr ""
+"Սարքավորումների և օպերացիոն համակարգի տեղեկությունները բաժանվել են առանձին "
+"ներդիրների"
 
 #: data/system.metainfo.xml.in:179
 msgid "Redesign the Operating System tab with clearer links and buttons"
 msgstr ""
+"Օպերացիոն համակարգի ներդիրը վերաձևավորվել է՝ ավելի հստակ հղումներով և "
+"կոճակներով"
 
 #: data/system.metainfo.xml.in:180
 msgid "Add a Firmware view to manage device firmware updates"
 msgstr ""
+"Ավելացվել է միկրոծրագրի տեսք՝ սարքի միկրոծրագրի թարմացումները կառավարելու "
+"համար"
 
 #: data/system.metainfo.xml.in:182
 msgid "More information:"
-msgstr ""
+msgstr "Լրացուցիչ տեղեկություններ՝"
 
 #: data/system.metainfo.xml.in:184
 msgid "Provide information for ARM CPUs"
-msgstr ""
+msgstr "Ավելացվել են տեղեկություններ ARM պրոցեսորների համար"
 
 #: data/system.metainfo.xml.in:185
 msgid "Provide information for more types of Graphics"
 msgstr ""
+"Ավելացվել են տեղեկություններ գրաֆիկական սարքերի ավելի շատ տեսակների համար"
 
 #: data/system.metainfo.xml.in:187
 msgid "Fixes:"
-msgstr ""
+msgstr "Շտկումներ՝"
 
 #: data/system.metainfo.xml.in:189
 msgid "Fix an issue where the view was destroyed early when navigating away"
-msgstr ""
+msgstr "Շտկվել է խնդիրը, երբ այլ տեղ անցնելիս տեսքը վաղաժամ ոչնչացվում էր"
 
 #: data/system.metainfo.xml.in:190
 msgid "Fix system memory calculation"
-msgstr ""
+msgstr "Շտկվել է համակարգի հիշողության հաշվարկը"
 
 #: data/system.metainfo.xml.in:194
 msgid "Ellipsize long hardware names"
-msgstr ""
+msgstr "Սարքավորումների երկար անունները սկսել են կրճատվել բազմակետով"
 
 #: data/system.metainfo.xml.in:195
 msgid "Performance improvements"
-msgstr ""
+msgstr "Բարելավվել է արտադրողականությունը"
 
 #~ msgid "About"
 #~ msgstr "Մասին"
