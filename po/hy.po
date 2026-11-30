@@ -8,31 +8,31 @@ msgstr ""
 "Project-Id-Version: switchboard-plug-about\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-17 17:12+0000\n"
-"PO-Revision-Date: 2024-01-25 02:35+0000\n"
-"Last-Translator: anonymous <noreply@weblate.org>\n"
-"Language-Team: Armenian <https://l10n.elementary.io/projects/switchboard/"
-"switchboard-plug-about/hy/>\n"
+"PO-Revision-Date: 2026-12-01 19:05+0000\n"
+"Last-Translator: Davit Yedigaryan <davit.yedigaryan.1993@gmail.com>\n"
+"Language-Team: Armenian <https://l10n.elementaryos.org/projects/settings/"
+"system/hy/>\n"
 "Language: hy\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 5.0.2\n"
+"X-Generator: Weblate 2026.5\n"
 "X-Launchpad-Export-Date: 2017-04-05 07:09+0000\n"
 
 #: src/Plug.vala:46
 msgid "System"
-msgstr ""
+msgstr "Համակարգ"
 
 #: src/Plug.vala:47
 msgid "View operating system and hardware information"
-msgstr ""
+msgstr "Դիտել օպերացիոն համակարգի և սարքավորումների մասին տեղեկությունները"
 
 #: src/Plug.vala:63 src/Plug.vala:127 src/Plug.vala:128 src/Plug.vala:129
 #: src/Plug.vala:130 src/Plug.vala:131 src/Plug.vala:132 src/Plug.vala:133
 #: src/Plug.vala:134 src/Plug.vala:135 src/Plug.vala:136
 msgid "Operating System"
-msgstr ""
+msgstr "Օպերացիոն համակարգ"
 
 #: src/Plug.vala:64 src/Plug.vala:138 src/Plug.vala:139 src/Plug.vala:140
 msgid "Hardware"
@@ -40,40 +40,36 @@ msgstr "Սարքավորումներ"
 
 #: src/Plug.vala:65 src/Plug.vala:144 src/Plug.vala:145
 #: src/Views/FirmwareView.vala:35
-#, fuzzy
-#| msgid "Hardware"
 msgid "Firmware"
-msgstr "Սարքավորումներ"
+msgstr "Միկրոծրագիր"
 
 #: src/Plug.vala:66 src/Plug.vala:147 src/Views/DriversView.vala:19
 msgid "Drivers"
-msgstr ""
+msgstr "Սարքավարման ծրագրեր"
 
 #: src/Plug.vala:128 src/Views/OperatingSystemView.vala:238
 msgid "Automatic Updates"
-msgstr ""
+msgstr "Ավտոմատ թարմացումներ"
 
 #: src/Plug.vala:129 src/Views/OperatingSystemView.vala:288
 msgid "Basics Guide"
-msgstr ""
+msgstr "Հիմունքների ուղեցույց"
 
 #: src/Plug.vala:130 src/Views/OperatingSystemView.vala:295
 msgid "Get Help"
-msgstr ""
+msgstr "Ստանալ օգնություն"
 
 #: src/Plug.vala:131
 msgid "Get Involved or Sponsor Us"
-msgstr ""
+msgstr "Միանալ նախագծին կամ հովանավորել մեզ"
 
 #: src/Plug.vala:132
 msgid "Get Support"
-msgstr ""
+msgstr "Ստանալ աջակցություն"
 
 #: src/Plug.vala:133 src/Views/OperatingSystemView.vala:302
-#, fuzzy
-#| msgid "Website"
 msgid "Our Website"
-msgstr "Կայք"
+msgstr "Մեր կայքը"
 
 #: src/Plug.vala:134
 msgid "Report a Problem"
@@ -81,76 +77,78 @@ msgstr "Հայտնել խնդրի մասին"
 
 #: src/Plug.vala:135 src/Views/OperatingSystemView.vala:329
 msgid "Restore Default Settings"
-msgstr ""
+msgstr "Վերականգնել լռելյայն կարգավորումները"
 
 #: src/Plug.vala:136 src/Views/OperatingSystemView.vala:331
 msgid "Send Feedback"
-msgstr ""
+msgstr "Ուղարկել հետադարձ կապ"
 
 #: src/Plug.vala:139
 msgid "Device name"
-msgstr ""
+msgstr "Սարքի անուն"
 
 #: src/Plug.vala:140
 msgid "Host name"
-msgstr ""
+msgstr "Հոսթի անուն"
 
 #. https://github.com/elementary/switchboard-plug-about/issues/219
 #: src/Plug.vala:142
 msgid "About This Device"
-msgstr ""
+msgstr "Այս սարքի մասին"
 
 #: src/Plug.vala:145 src/Views/FirmwareView.vala:84
 msgid "Restart to Firmware Setup…"
-msgstr ""
+msgstr "Վերագործարկել միկրոծրագրի կարգավորման համար…"
 
 #: src/Views/DriversView.vala:20
 msgid ""
 "Broadcom® Wi-Fi adapters, NVIDIA® graphics, and some virtual machines may "
 "not function properly without additional drivers."
 msgstr ""
+"Broadcom® Wi-Fi ադապտերները, NVIDIA® գրաֆիկական քարտերն և որոշ վիրտուալ "
+"մեքենաներ կարող են ճիշտ չաշխատել առանց լրացուցիչ սարքավարման ծրագրերի։"
 
 #: src/Views/DriversView.vala:25
 msgid "No drivers available"
-msgstr ""
+msgstr "Սարքավարման ծրագրեր չկան"
 
 #: src/Views/DriversView.vala:26
 msgid "This device doesn't need any additional drivers."
-msgstr ""
+msgstr "Այս սարքին լրացուցիչ սարքավարման ծրագրեր պետք չեն։"
 
 #: src/Views/DriversView.vala:30
-#, fuzzy
-#| msgid "Check for Updates"
 msgid "Checking for Drivers"
-msgstr "Թարմացումների ստուգում"
+msgstr "Սարքավարման ծրագրերը ստուգվում են"
 
 #: src/Views/DriversView.vala:31
 msgid "Connecting to the driver service and searching for drivers."
 msgstr ""
+"Կապ է հաստատվում սարքավարման ծրագրերի ծառայության հետ և որոնվում են "
+"սարքավարման ծրագրեր։"
 
 #: src/Views/DriversView.vala:51
 msgid "Failed to install driver"
-msgstr ""
+msgstr "Չհաջողվեց տեղադրել սարքավարման ծրագիրը"
 
 #: src/Views/DriversView.vala:52
 msgid "Manually refreshing driver information may resolve the issue"
-msgstr ""
+msgstr "Սարքավարման ծրագրերի տվյալները ձեռքով թարմացնելը կարող է լուծել խնդիրը"
 
 #: src/Views/DriversView.vala:55 src/Views/OperatingSystemView.vala:214
 msgid "Refresh"
-msgstr ""
+msgstr "Թարմացնել"
 
 #: src/Views/DriversView.vala:55
 msgid "Refresh driver information"
-msgstr ""
+msgstr "Թարմացնել սարքավարման ծրագրերի տվյալները"
 
 #: src/Views/DriversView.vala:56 src/Views/OperatingSystemView.vala:226
 msgid "Learn More…"
-msgstr ""
+msgstr "Իմանալ ավելին…"
 
 #: src/Views/DriversView.vala:91
 msgid "Failed to install"
-msgstr ""
+msgstr "Չհաջողվեց տեղադրել"
 
 #: src/Views/DriversView.vala:92
 msgid ""
@@ -158,270 +156,271 @@ msgid ""
 "third-party software source, or a package manager error. Manually refreshing "
 "may resolve the issue."
 msgstr ""
+"Սա կարող է առաջացած լինել ինքնուրույն տեղադրված կամ ձեռքով կոմպիլացված "
+"ծրագրաշարի, երրորդ կողմի ծրագրաշարի աղբյուրի կամ փաթեթների կառավարչի սխալի "
+"պատճառով։ Ձեռքով թարմացնելը կարող է լուծել խնդիրը։"
 
 #: src/Views/DriversView.vala:156
 #, c-format
 msgid "Installing %s…"
-msgstr ""
+msgstr "%s-ը տեղադրվում է…"
 
 #: src/Views/FirmwareReleaseView.vala:27 src/Views/FirmwareView.vala:63
 msgid "All Updates"
-msgstr ""
+msgstr "Բոլոր թարմացումները"
 
 #: src/Views/FirmwareReleaseView.vala:66
 msgid "Version:"
-msgstr ""
+msgstr "Տարբերակ՝"
 
 #: src/Views/FirmwareReleaseView.vala:75
 msgid "Vendor:"
-msgstr ""
+msgstr "Մատակարար՝"
 
 #: src/Views/FirmwareReleaseView.vala:84
 msgid "Size:"
-msgstr ""
+msgstr "Չափ՝"
 
 #: src/Views/FirmwareReleaseView.vala:93
 msgid "Estimated time to install:"
-msgstr ""
+msgstr "Տեղադրման մոտավոր ժամանակ՝"
 
 #: src/Views/FirmwareReleaseView.vala:121
 msgid "There are no releases available for this device."
-msgstr ""
+msgstr "Այս սարքի համար թողարկումներ չկան։"
 
 #: src/Views/FirmwareReleaseView.vala:194 src/Widgets/FirmwareUpdateRow.vala:73
 msgid "Update"
-msgstr ""
+msgstr "Թարմացնել"
 
 #: src/Views/FirmwareReleaseView.vala:197
 msgid "Up to date"
-msgstr ""
+msgstr "Արդիական է"
 
 #: src/Views/FirmwareReleaseView.vala:218
 msgid "less than a minute"
-msgstr ""
+msgstr "մեկ րոպեից պակաս"
 
 #: src/Views/FirmwareReleaseView.vala:222
 #, c-format
 msgid "%llu minute"
 msgid_plural "%llu minutes"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%llu րոպե"
+msgstr[1] "%llu րոպե"
 
 #: src/Views/FirmwareView.vala:36
 msgid ""
 "Firmware updates provided by device manufacturers can improve performance "
 "and fix critical security issues."
 msgstr ""
+"Սարքերի արտադրողների տրամադրած միկրոծրագրի թարմացումները կարող են բարելավել "
+"արտադրողականությունն և շտկել անվտանգության կարևոր խնդիրներ։"
 
 #: src/Views/FirmwareView.vala:42
 msgid "Do not unplug the device during the update."
-msgstr ""
+msgstr "Թարմացման ընթացքում սարքը մի անջատեք հոսանքից։"
 
 #: src/Views/FirmwareView.vala:46 src/Views/OperatingSystemView.vala:548
-#, fuzzy
-#| msgid "Check for Updates"
 msgid "Checking for Updates"
-msgstr "Թարմացումների ստուգում"
+msgstr "Թարմացումները ստուգվում են"
 
 #: src/Views/FirmwareView.vala:47
 msgid "Connecting to the firmware service and searching for updates."
 msgstr ""
+"Կապ է հաստատվում միկրոծրագրերի ծառայության հետ և որոնվում են թարմացումներ։"
 
 #: src/Views/FirmwareView.vala:114
 msgid "Firmware Updates Are Not Available"
-msgstr ""
+msgstr "Միկրոծրագրի թարմացումները հասանելի չեն"
 
 #: src/Views/FirmwareView.vala:115
 msgid "Firmware updates are not supported on this or any connected devices."
 msgstr ""
+"Այս կամ որևէ միացված սարքի համար միկրոծրագրի թարմացումները չեն աջակցվում։"
 
 #: src/Views/FirmwareView.vala:117
 msgid "The Firmware Service Is Not Available"
-msgstr ""
+msgstr "Միկրոծրագրերի ծառայությունը հասանելի չէ"
 
 #: src/Views/FirmwareView.vala:118
 msgid "Please make sure “fwupd” is installed and enabled."
-msgstr ""
+msgstr "Համոզվեք, որ «fwupd»-ը տեղադրված և միացված է։"
 
 #: src/Views/FirmwareView.vala:217
 #, c-format
 msgid "%u Update Available"
 msgid_plural "%u Updates Available"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Հասանելի է %u թարմացում"
+msgstr[1] "Հասանելի է %u թարմացում"
 
 #: src/Views/FirmwareView.vala:221
 msgid "Up to Date"
-msgstr ""
+msgstr "Արդիական է"
 
 #: src/Views/FirmwareView.vala:229
 #, c-format
 msgid "“%s” is being updated"
-msgstr ""
+msgstr "«%s»-ը թարմացվում է"
 
 #: src/Views/FirmwareView.vala:329
 msgid "Failed to install firmware release"
-msgstr ""
+msgstr "Չհաջողվեց տեղադրել միկրոծրագրի թողարկումը"
 
 #: src/Views/FirmwareView.vala:350
 #, c-format
 msgid "“%s” needs to manually be put in update mode"
-msgstr ""
+msgstr "«%s»-ը պետք է ձեռքով անցկացնել թարմացման ռեժիմի"
 
 #: src/Views/FirmwareView.vala:359
 msgid "Continue"
-msgstr ""
+msgstr "Շարունակել"
 
 #: src/Views/FirmwareView.vala:372
 msgid "An update requires the system to restart to complete"
-msgstr ""
+msgstr "Թարմացումն ավարտելու համար անհրաժեշտ է վերագործարկել համակարգը"
 
 #: src/Views/FirmwareView.vala:373
 msgid "This will close all open applications and restart this device."
-msgstr ""
+msgstr "Բոլոր բաց հավելվածները կփակվեն, և այս սարքը կվերագործարկվի։"
 
 #: src/Views/FirmwareView.vala:381 src/Views/FirmwareView.vala:430
 msgid "Restart"
-msgstr ""
+msgstr "Վերագործարկել"
 
 #: src/Views/FirmwareView.vala:396
 msgid "An update requires the system to shut down to complete"
-msgstr ""
+msgstr "Թարմացումն ավարտելու համար անհրաժեշտ է անջատել համակարգը"
 
 #: src/Views/FirmwareView.vala:397
 msgid "This will close all open applications and turn off this device."
-msgstr ""
+msgstr "Բոլոր բաց հավելվածները կփակվեն, և այս սարքը կանջատվի։"
 
 #: src/Views/FirmwareView.vala:405
 msgid "Shut Down"
-msgstr ""
+msgstr "Անջատել"
 
 #: src/Views/FirmwareView.vala:420
 msgid "Restart to firmware setup"
-msgstr ""
+msgstr "Վերագործարկել միկրոծրագրի կարգավորման համար"
 
 #: src/Views/FirmwareView.vala:421
 msgid ""
 "This will close all open applications, restart this device, and open the "
 "firmware setup screen."
 msgstr ""
+"Բոլոր բաց հավելվածները կփակվեն, այս սարքը կվերագործարկվի և կբացվի "
+"միկրոծրագրի կարգավորման էկրանը։"
 
 #: src/Views/FirmwareView.vala:445
 msgid "Unable to restart to firmware setup"
-msgstr ""
+msgstr "Չհաջողվեց վերագործարկել միկրոծրագրի կարգավորման համար"
 
 #: src/Views/FirmwareView.vala:446
 msgid "A system error prevented automatically restarting into firmware setup."
 msgstr ""
+"Համակարգային սխալի պատճառով չհաջողվեց ավտոմատ վերագործարկել և բացել "
+"միկրոծրագրի կարգավորման էկրանը։"
 
 #: src/Views/HardwareView.vala:49
 msgid "You do not have permission to change the device name"
-msgstr ""
+msgstr "Դուք սարքի անունը փոխելու թույլտվություն չունեք"
 
 #: src/Views/HardwareView.vala:60
-#, fuzzy, c-format
+#, c-format
 msgid "%s memory"
-msgstr "Հիշողություն ՝"
+msgstr "%s հիշողություն"
 
 #: src/Views/HardwareView.vala:66 src/Views/HardwareView.vala:365
-#, fuzzy
-#| msgid "Graphics:"
 msgid "Unknown Graphics"
-msgstr "Գրաֆիկա՝"
+msgstr "Անհայտ գրաֆիկական սարք"
 
 #: src/Views/HardwareView.vala:81
-#, fuzzy
-#| msgid "Processor:"
 msgid "Unknown storage"
-msgstr "Պրոցեսոր՝"
+msgstr "Անհայտ կուտակիչ"
 
 #: src/Views/HardwareView.vala:127
 msgid "Manufacturer Website"
-msgstr ""
+msgstr "Արտադրողի կայքը"
 
 #: src/Views/HardwareView.vala:160
 msgid "Update device name"
-msgstr ""
+msgstr "Թարմացնել սարքի անունը"
 
 #: src/Views/HardwareView.vala:180
 msgid "Device name saved"
-msgstr ""
+msgstr "Սարքի անունը պահպանվել է"
 
 #: src/Views/HardwareView.vala:283 src/Views/HardwareView.vala:405
-#, fuzzy
-#| msgid "Processor:"
 msgid "Unknown Processor"
-msgstr "Պրոցեսոր՝"
+msgstr "Անհայտ պրոցեսոր"
 
 #: src/Views/HardwareView.vala:289
-#, fuzzy, c-format
-#| msgid "Dual-Core"
+#, c-format
 msgid "Dual-Core %s"
-msgstr "Երկ-միջուկ"
+msgstr "Երկմիջուկ %s"
 
 #: src/Views/HardwareView.vala:291
-#, fuzzy, c-format
-#| msgid "Quad-Core"
+#, c-format
 msgid "Quad-Core %s"
-msgstr "Չորս-միջուկ"
+msgstr "Քառամիջուկ %s"
 
 #: src/Views/HardwareView.vala:293
 #, c-format
 msgid "Hexa-Core %s"
-msgstr ""
+msgstr "Վեցամիջուկ %s"
 
 #: src/Views/HardwareView.vala:478
 msgid "Unknown"
 msgstr "Անհայտ"
 
 #: src/Views/HardwareView.vala:533
-#, fuzzy, c-format
+#, c-format
 msgid "%s storage (NVMe SSD)"
-msgstr "Պահուստ"
+msgstr "%s կուտակիչ (NVMe SSD)"
 
 #: src/Views/HardwareView.vala:535
-#, fuzzy, c-format
+#, c-format
 msgid "%s storage (eMMC)"
-msgstr "Պահուստ"
+msgstr "%s կուտակիչ (eMMC)"
 
 #: src/Views/HardwareView.vala:537
-#, fuzzy, c-format
+#, c-format
 msgid "%s storage (SATA SSD)"
-msgstr "Պահուստ"
+msgstr "%s կուտակիչ (SATA SSD)"
 
 #: src/Views/HardwareView.vala:540
-#, fuzzy, c-format
+#, c-format
 msgid "%s storage (HDD)"
-msgstr "Պահուստ"
+msgstr "%s կուտակիչ (HDD)"
 
 #. Set fallback string for the device type
 #: src/Views/HardwareView.vala:545
-#, fuzzy, c-format
+#, c-format
 msgid "%s storage"
-msgstr "Պահուստ"
+msgstr "%s կուտակիչ"
 
 #: src/Views/HardwareView.vala:717
 msgid "byte"
 msgid_plural "bytes"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "բայթ"
+msgstr[1] "բայթ"
 
 #: src/Views/HardwareView.vala:719
 #, c-format
 msgid "%u byte"
 msgid_plural "%u bytes"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%u բայթ"
+msgstr[1] "%u բայթ"
 
 #: src/Views/HardwareView.vala:726
 #, c-format
 msgctxt "format-size"
 msgid "%u %s"
-msgstr ""
+msgstr "%u %s"
 
 #: src/Views/OperatingSystemView.vala:209
 msgid "Download"
-msgstr ""
+msgstr "Ներբեռնել"
 
 #: src/Views/OperatingSystemView.vala:212
 msgid "Cancel"
@@ -432,79 +431,85 @@ msgid ""
 "Updates will be automatically downloaded. They will be installed when this "
 "device is restarted."
 msgstr ""
+"Թարմացումներն ավտոմատ կներբեռնվեն։ Դրանք կտեղադրվեն այս սարքը վերագործարկելիս"
+"։"
 
 #: src/Views/OperatingSystemView.vala:309
 msgid "Get Involved"
-msgstr ""
+msgstr "Միանալ նախագծին"
 
 #: src/Views/OperatingSystemView.vala:496
 #, c-format
 msgid "Built on %s"
-msgstr ""
+msgstr "Կառուցված է %s հիմքի վրա"
 
 #: src/Views/OperatingSystemView.vala:516
 msgid "System updates not available"
-msgstr ""
+msgstr "Համակարգի թարմացումները հասանելի չեն"
 
 #: src/Views/OperatingSystemView.vala:517
 msgid "Couldn't connect to the backend. Try logging out to resolve the issue."
 msgstr ""
+"Չհաջողվեց կապվել ֆոնային ծառայության հետ։ Խնդիրը լուծելու համար փորձեք դուրս "
+"գալ համակարգից։"
 
 #: src/Views/OperatingSystemView.vala:530
 msgid "Up To Date"
-msgstr ""
+msgstr "Արդիական է"
 
 #: src/Views/OperatingSystemView.vala:534
 #, c-format
 msgid "Last checked %s"
-msgstr ""
+msgstr "Վերջին ստուգումը՝ %s"
 
 #: src/Views/OperatingSystemView.vala:541
 msgid "Last checked unknown"
-msgstr ""
+msgstr "Վերջին ստուգման ժամանակն անհայտ է"
 
 #: src/Views/OperatingSystemView.vala:554
 msgid "Updates Available"
-msgstr ""
+msgstr "Հասանելի են թարմացումներ"
 
 #: src/Views/OperatingSystemView.vala:561
 #, c-format
 msgid "%i update available (%s)"
 msgid_plural "%i updates available (%s)"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Հասանելի է %i թարմացում (%s)"
+msgstr[1] "Հասանելի է %i թարմացում (%s)"
 
 #: src/Views/OperatingSystemView.vala:572
 msgid "Unable to determine number of updates"
-msgstr ""
+msgstr "Չհաջողվեց որոշել թարմացումների քանակը"
 
 #: src/Views/OperatingSystemView.vala:586
 msgid "Downloading Updates"
-msgstr ""
+msgstr "Թարմացումները ներբեռնվում են"
 
 #: src/Views/OperatingSystemView.vala:595
 msgid "Restart to install pending updates"
-msgstr ""
+msgstr "Վերագործարկեք՝ սպասող թարմացումները տեղադրելու համար"
 
 #: src/Views/OperatingSystemView.vala:596
 msgid ""
 "Updates have been downloaded. A restart is required to finish installing "
 "them."
 msgstr ""
+"Թարմացումները ներբեռնված են։ Տեղադրումն ավարտելու համար անհրաժեշտ է "
+"վերագործարկում։"
 
 #: src/Views/OperatingSystemView.vala:601
 #: src/Views/OperatingSystemView.vala:627
 msgid "Failed to download updates"
-msgstr ""
+msgstr "Չհաջողվեց ներբեռնել թարմացումները"
 
 #: src/Views/OperatingSystemView.vala:602
 msgid "Manually refreshing updates may resolve the issue"
-msgstr ""
+msgstr "Թարմացումները ձեռքով նորից ստուգելը կարող է լուծել խնդիրը"
 
 #: src/Views/OperatingSystemView.vala:617
 #, c-format
 msgid "%s of %s"
-msgstr ""
+msgstr "%s / %s"
 
 #: src/Views/OperatingSystemView.vala:628
 msgid ""
@@ -512,45 +517,51 @@ msgid ""
 "third-party software source, or a package manager error. Manually refreshing "
 "updates may resolve the issue."
 msgstr ""
+"Սա կարող է առաջացած լինել ինքնուրույն տեղադրված կամ ձեռքով կոմպիլացված "
+"ծրագրաշարի, երրորդ կողմի ծրագրաշարի աղբյուրի կամ փաթեթների կառավարչի սխալի "
+"պատճառով։ Թարմացումները ձեռքով նորից ստուգելը կարող է լուծել խնդիրը։"
 
 #: src/Views/OperatingSystemView.vala:670
 msgid "System Settings Will Be Restored to The Factory Defaults"
 msgstr ""
+"Համակարգի կարգավորումները կվերականգնվեն գործարանային լռելյայն արժեքներին"
 
 #: src/Views/OperatingSystemView.vala:671
 msgid ""
 "All system settings and data will be reset to the default values. Personal "
 "data, such as music and pictures, will be unaffected."
 msgstr ""
+"Համակարգի բոլոր կարգավորումներն ու տվյալները կվերակայվեն լռելյայն արժեքներին"
+"։ Անձնական տվյալները, օրինակ՝ երաժշտությունն ու նկարները, չեն փոխվի։"
 
 #: src/Views/OperatingSystemView.vala:679
 msgid "Restore Settings"
-msgstr ""
+msgstr "Վերականգնել կարգավորումները"
 
 #: src/Views/OperatingSystemView.vala:824
 msgid "Sponsor Us"
-msgstr ""
+msgstr "Հովանավորել մեզ"
 
 #. /TRANSLATORS: first value is a percentage, second value is an amount in USD
 #: src/Views/OperatingSystemView.vala:887
 #, c-format
 msgid "%.0f%% towards $%'5.0f per month goal"
-msgstr ""
+msgstr "%.0f%%՝ ամսական $%'5.0f նպատակից"
 
 #: src/Widgets/UpdateDetailsDialog.vala:14
 msgid "What's New"
-msgstr ""
+msgstr "Ինչ նորություն կա"
 
 #: src/Widgets/UpdateDetailsDialog.vala:20
 #, c-format
 msgid "%u package will be upgraded"
 msgid_plural "%u packages will be upgraded"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%u փաթեթ կթարմացվի"
+msgstr[1] "%u փաթեթ կթարմացվի"
 
 #: src/Widgets/UpdateDetailsDialog.vala:67
 msgid "Close"
-msgstr ""
+msgstr "Փակել"
 
 #~ msgid "Suggest Translations"
 #~ msgstr "Առաջարկիր թարգմանություններ"
