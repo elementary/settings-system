@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: switchboard-plug-about\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-17 17:12+0000\n"
-"PO-Revision-Date: 2026-12-01 19:05+0000\n"
+"PO-Revision-Date: 2026-12-03 21:04+0000\n"
 "Last-Translator: Davit Yedigaryan <davit.yedigaryan.1993@gmail.com>\n"
 "Language-Team: Armenian <https://l10n.elementaryos.org/projects/settings/"
 "system/hy/>\n"
@@ -251,7 +251,7 @@ msgstr "Համոզվեք, որ «fwupd»-ը տեղադրված և միացված
 msgid "%u Update Available"
 msgid_plural "%u Updates Available"
 msgstr[0] "Հասանելի է %u թարմացում"
-msgstr[1] "Հասանելի է %u թարմացում"
+msgstr[1] "Հասանելի են %u թարմացումներ"
 
 #: src/Views/FirmwareView.vala:221
 msgid "Up to Date"
@@ -475,7 +475,7 @@ msgstr "Հասանելի են թարմացումներ"
 msgid "%i update available (%s)"
 msgid_plural "%i updates available (%s)"
 msgstr[0] "Հասանելի է %i թարմացում (%s)"
-msgstr[1] "Հասանելի է %i թարմացում (%s)"
+msgstr[1] "Հասանելի են %i թարմացումներ (%s)"
 
 #: src/Views/OperatingSystemView.vala:572
 msgid "Unable to determine number of updates"
@@ -557,7 +557,7 @@ msgstr "Ինչ նորություն կա"
 msgid "%u package will be upgraded"
 msgid_plural "%u packages will be upgraded"
 msgstr[0] "%u փաթեթ կթարմացվի"
-msgstr[1] "%u փաթեթ կթարմացվի"
+msgstr[1] "%u փաթեթներ կթարմացվեն"
 
 #: src/Widgets/UpdateDetailsDialog.vala:67
 msgid "Close"
