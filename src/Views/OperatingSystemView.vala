@@ -213,6 +213,8 @@ public class About.OperatingSystemView : Gtk.Box {
 
         var refresh_button = new Gtk.Button.with_label (_("Refresh"));
 
+        var reboot_button = new Gtk.Button.with_label (_("Reboot"));
+
         button_stack = new Gtk.Stack () {
             hhomogeneous = false,
             transition_type = CROSSFADE,
@@ -222,6 +224,7 @@ public class About.OperatingSystemView : Gtk.Box {
         button_stack.add_named (update_button, "update");
         button_stack.add_named (cancel_button, "cancel");
         button_stack.add_named (refresh_button, "refresh");
+        button_stack.add_named (reboot_button, "reboot");
 
         var details_button = new Gtk.Button.with_label (_("Learn More…")) {
             halign = START,
@@ -432,7 +435,7 @@ public class About.OperatingSystemView : Gtk.Box {
         });
 
         refresh_button.clicked.connect (refresh_clicked);
-
+        reboot_button.clicked.connect (reboot_clicked);
         details_button.clicked.connect (details_clicked);
     }
 
@@ -588,7 +591,7 @@ public class About.OperatingSystemView : Gtk.Box {
                 updates_image.icon_name = "system-reboot";
                 updates_title.label = _("Restart to install pending updates");
                 updates_description.label = _("Updates have been downloaded. A restart is required to finish installing them.");
-                button_stack.visible_child_name = "blank";
+                button_stack.visible_child_name = "reboot";
                 break;
             case ERROR:
                 updates_image.icon_name = "dialog-error";
@@ -649,6 +652,10 @@ public class About.OperatingSystemView : Gtk.Box {
         } catch (Error e) {
             critical ("Failed to check for updates: %s", e.message);
         }
+    }
+
+    private void reboot_clicked () {
+        LoginManager.get_instance ().reboot ();
     }
 
     private void launch_uri (string uri) {
