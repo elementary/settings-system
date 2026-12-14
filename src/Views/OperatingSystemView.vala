@@ -213,7 +213,7 @@ public class About.OperatingSystemView : Gtk.Box {
 
         var refresh_button = new Gtk.Button.with_label (_("Refresh"));
 
-        var reboot_button = new Gtk.Button.with_label (_("Reboot"));
+        var reboot_button = new Gtk.Button.with_label (_("Restart"));
 
         button_stack = new Gtk.Stack () {
             hhomogeneous = false,
